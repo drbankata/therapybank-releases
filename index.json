@@ -1,0 +1,72 @@
+{
+  "product": "therapybank",
+  "published": "2026-12-04",
+  "entries": [
+    {
+      "edition": "callbank-server",
+      "os": "windows",
+      "arch": "amd64",
+      "version": "1.0.0",
+      "file": "Therapybank-Callbank-Server-Windows-1.0.0.bankupdate",
+      "sha256": "d7bba13fcac6797705e5fd8981f6afe4b6630f2a6ea6c2b34707e89d6c551e09",
+      "size": 15460743,
+      "built": "2026-12-04",
+      "notes": "The first release of Therapybank."
+    },
+    {
+      "edition": "callbank",
+      "os": "windows",
+      "arch": "amd64",
+      "version": "1.0.0",
+      "file": "Therapybank-Callbank-Windows-1.0.0.bankupdate",
+      "sha256": "73701b33544a9ac15c17f79dcf008bf320ce430b34d5fecbb5d7b1677ef57284",
+      "size": 15427048,
+      "built": "2026-12-04",
+      "notes": "The first release of Therapybank."
+    },
+    {
+      "edition": "cloud-server",
+      "os": "windows",
+      "arch": "amd64",
+      "version": "1.0.0",
+      "file": "Therapybank-Cloud-Server-Windows-1.0.0.bankupdate",
+      "sha256": "a391a533762bf7e4e44551147da9472ae24798d6fc775cee6e041f76e32cd74c",
+      "size": 15484968,
+      "built": "2026-12-04",
+      "notes": "The first release of Therapybank."
+    },
+    {
+      "edition": "cloud",
+      "os": "windows",
+      "arch": "amd64",
+      "version": "1.0.0",
+      "file": "Therapybank-Cloud-Windows-1.0.0.bankupdate",
+      "sha256": "ad363dbacf71392ac6312bf0c8c2c944558ce8a2911e76baa2986197dd14b735",
+      "size": 15418320,
+      "built": "2026-12-04",
+      "notes": "The first release of Therapybank."
+    },
+    {
+      "edition": "server",
+      "os": "windows",
+      "arch": "amd64",
+      "version": "1.0.0",
+      "file": "Therapybank-Server-Windows-1.0.0.bankupdate",
+      "sha256": "7f8fd3f52c69fe13cf8b7535c282471a0a8f2d6d7f6cf8833399d04a2e8f3f0c",
+      "size": 15405792,
+      "built": "2026-12-04",
+      "notes": "The first release of Therapybank."
+    },
+    {
+      "edition": "offline",
+      "os": "windows",
+      "arch": "amd64",
+      "version": "1.0.0",
+      "file": "Therapybank-Windows-1.0.0.bankupdate",
+      "sha256": "a397beba209dbbd6625a0965c824e9e13045a6e415f92a52b5ce2d283f54e287",
+      "size": 15346451,
+      "built": "2026-12-04",
+      "notes": "The first release of Therapybank."
+    }
+  ]
+}
